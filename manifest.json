@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Saver - Study Topic Organizer",
+  "version": "1.0.0",
+  "description": "Save and organize your tabs by study topics",
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Saver"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
